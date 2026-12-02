@@ -1,0 +1,35 @@
+name: pantrypal
+description: "PantryPal — Your Smart Kitchen Companion. Less Waste. More Taste. Smarter Cooking."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  cloud_firestore: ^7.2.0
+  provider: ^6.1.5
+  google_fonts: ^9.0.0
+  shared_preferences: ^2.5.6
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+  flutter_local_notifications: ^23.0.4
+  timezone: ^0.11.2
+  image_picker: ^1.2.4
+  # Added by the setup command in SETUP.md:
+  # flutter_local_notifications, timezone, image_picker
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/

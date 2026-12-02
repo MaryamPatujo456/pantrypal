@@ -1,0 +1,345 @@
+[
+ {
+  "from": "Butter",
+  "to": "Oil",
+  "ratio": "Use ¾ of the amount",
+  "note": "Less rich flavour, but works well for cooking and most cakes.",
+  "display": "Cooking oil"
+ },
+ {
+  "from": "Butter",
+  "to": "Ghee",
+  "ratio": "Use the same amount",
+  "note": "Richer, nutty flavour. Great in desi dishes and sweets."
+ },
+ {
+  "from": "Ghee",
+  "to": "Butter",
+  "ratio": "Use the same amount",
+  "note": "Slightly milder; avoid very high heat as butter can burn."
+ },
+ {
+  "from": "Ghee",
+  "to": "Oil",
+  "ratio": "Use the same amount",
+  "note": "Lighter flavour; you lose some of the traditional aroma.",
+  "display": "Cooking oil",
+  "notFor": [
+   "dessert"
+  ]
+ },
+ {
+  "from": "Oil",
+  "to": "Ghee",
+  "ratio": "Use the same amount",
+  "note": "Adds a rich, nutty taste.",
+  "notFor": [
+   "raw"
+  ]
+ },
+ {
+  "from": "Oil",
+  "to": "Butter",
+  "ratio": "Use the same amount",
+  "note": "Adds richness; not suitable for deep-frying.",
+  "notFor": [
+   "frying",
+   "raw"
+  ]
+ },
+ {
+  "from": "Olive oil",
+  "to": "Oil",
+  "ratio": "Use the same amount",
+  "note": "Neutral taste instead of fruity olive flavour.",
+  "display": "Cooking oil"
+ },
+ {
+  "from": "Milk",
+  "to": "Yogurt",
+  "ratio": "Thin ½ cup yogurt with ½ cup water per cup of milk",
+  "note": "Adds a slight tang; works in baking and curries.",
+  "onlyFor": [
+   "baking",
+   "curry",
+   "soup"
+  ]
+ },
+ {
+  "from": "Milk",
+  "to": "Cream",
+  "ratio": "Mix ½ cup cream with ½ cup water",
+  "note": "Richer and creamier result.",
+  "notFor": [
+   "drink"
+  ]
+ },
+ {
+  "from": "Yogurt",
+  "to": "Milk",
+  "ratio": "Add 1 tbsp lemon juice to 1 cup milk, rest 5 min",
+  "note": "Thinner than yogurt; fine for marinades, baking and curries.",
+  "display": "Milk + lemon juice",
+  "onlyFor": [
+   "baking",
+   "curry",
+   "frying"
+  ]
+ },
+ {
+  "from": "Yogurt",
+  "to": "Cream",
+  "ratio": "Use the same amount",
+  "note": "Richer and less tangy.",
+  "onlyFor": [
+   "curry",
+   "soup"
+  ]
+ },
+ {
+  "from": "Cream",
+  "to": "Milk",
+  "ratio": "Use milk with 1 tbsp butter per cup",
+  "note": "Lighter sauce; simmer a little longer to thicken.",
+  "display": "Milk + butter"
+ },
+ {
+  "from": "Cream",
+  "to": "Yogurt",
+  "ratio": "Use the same amount, add off the heat",
+  "note": "Tangier; stir in at the end so it does not split.",
+  "onlyFor": [
+   "curry",
+   "soup"
+  ]
+ },
+ {
+  "from": "Lemon",
+  "to": "Vinegar",
+  "ratio": "Use half the amount",
+  "note": "Sharper acidity; fine in savoury dishes.",
+  "display": "Vinegar",
+  "notFor": [
+   "dessert",
+   "drink",
+   "sweet"
+  ]
+ },
+ {
+  "from": "Lemon",
+  "to": "Lime",
+  "ratio": "Use the same amount",
+  "note": "Very similar acidity with a slightly different aroma."
+ },
+ {
+  "from": "Lime",
+  "to": "Lemon",
+  "ratio": "Use the same amount",
+  "note": "Very similar acidity."
+ },
+ {
+  "from": "Vinegar",
+  "to": "Lemon",
+  "ratio": "Use double the amount",
+  "note": "Fresher, fruitier acidity.",
+  "display": "Lemon juice"
+ },
+ {
+  "from": "Eggs",
+  "to": "Banana",
+  "ratio": "½ mashed banana per egg",
+  "note": "Adds sweetness and moisture; best in sweet bakes.",
+  "onlyFor": [
+   "baking"
+  ],
+  "notFor": [
+   "frying"
+  ]
+ },
+ {
+  "from": "Eggs",
+  "to": "Yogurt",
+  "ratio": "¼ cup yogurt per egg",
+  "note": "Keeps bakes moist; slightly denser texture.",
+  "onlyFor": [
+   "baking"
+  ]
+ },
+ {
+  "from": "Flour",
+  "to": "Wheat flour",
+  "ratio": "Use the same amount",
+  "note": "Denser and nuttier result.",
+  "display": "Wheat flour (atta)"
+ },
+ {
+  "from": "Wheat flour",
+  "to": "Flour",
+  "ratio": "Use the same amount",
+  "note": "Softer and lighter texture.",
+  "display": "Plain flour (maida)"
+ },
+ {
+  "from": "Cornflour",
+  "to": "Flour",
+  "ratio": "Use double the amount",
+  "note": "Slightly less crisp coating or thickening.",
+  "onlyFor": [
+   "frying",
+   "soup",
+   "stir_fry"
+  ]
+ },
+ {
+  "from": "Sugar",
+  "to": "Honey",
+  "ratio": "Use ¾ of the amount and reduce liquid slightly",
+  "note": "Adds a floral flavour and browns faster."
+ },
+ {
+  "from": "Sugar",
+  "to": "Brown sugar",
+  "ratio": "Use the same amount",
+  "note": "Adds a caramel note and extra moisture."
+ },
+ {
+  "from": "Brown sugar",
+  "to": "Sugar",
+  "ratio": "Use the same amount",
+  "note": "Loses the caramel flavour."
+ },
+ {
+  "from": "Honey",
+  "to": "Sugar",
+  "ratio": "Use 1¼ times the amount plus a little water",
+  "note": "Less floral; same sweetness."
+ },
+ {
+  "from": "Baking powder",
+  "to": "Baking soda",
+  "ratio": "Use ¼ of the amount plus 1 tbsp yogurt or lemon juice",
+  "note": "Baking soda needs an acid to rise.",
+  "onlyFor": [
+   "baking"
+  ]
+ },
+ {
+  "from": "Baking soda",
+  "to": "Baking powder",
+  "ratio": "Use 3 times the amount",
+  "note": "Slightly less browning.",
+  "onlyFor": [
+   "baking"
+  ]
+ },
+ {
+  "from": "Tomatoes",
+  "to": "Tomato paste",
+  "ratio": "1 tbsp paste + 2 tbsp water per tomato",
+  "note": "Deeper, cooked-tomato flavour.",
+  "notFor": [
+   "raw"
+  ]
+ },
+ {
+  "from": "Tomato paste",
+  "to": "Tomatoes",
+  "ratio": "1 fresh tomato per tbsp of paste",
+  "note": "Cook a little longer to reduce the extra liquid."
+ },
+ {
+  "from": "Green onion",
+  "to": "Onion",
+  "ratio": "Use ¼ of a small onion per stalk",
+  "note": "Stronger flavour; cook it briefly."
+ },
+ {
+  "from": "Onion",
+  "to": "Green onion",
+  "ratio": "3–4 stalks per onion",
+  "note": "Milder; adds fresh green flavour."
+ },
+ {
+  "from": "Coriander",
+  "to": "Mint",
+  "ratio": "Use half the amount",
+  "note": "Different but fresh herbal flavour, nice as a garnish."
+ },
+ {
+  "from": "Mint",
+  "to": "Coriander",
+  "ratio": "Use the same amount",
+  "note": "Less cooling, but still fresh."
+ },
+ {
+  "from": "Pasta",
+  "to": "Noodles",
+  "ratio": "Use the same weight",
+  "note": "Different texture; works with most sauces."
+ },
+ {
+  "from": "Noodles",
+  "to": "Pasta",
+  "ratio": "Use spaghetti, same weight",
+  "note": "Slightly firmer bite."
+ },
+ {
+  "from": "Chili powder",
+  "to": "Paprika",
+  "ratio": "Use double the amount",
+  "note": "Much milder heat with more colour."
+ },
+ {
+  "from": "Paprika",
+  "to": "Chili powder",
+  "ratio": "Use half the amount",
+  "note": "Hotter, so add gradually."
+ },
+ {
+  "from": "Green chilies",
+  "to": "Chili flakes",
+  "ratio": "¼ tsp flakes per chili",
+  "note": "Dry heat instead of fresh flavour."
+ },
+ {
+  "from": "Chili flakes",
+  "to": "Chili powder",
+  "ratio": "Use half the amount",
+  "note": "Heat is more evenly spread."
+ },
+ {
+  "from": "Garam masala",
+  "to": "Cumin",
+  "ratio": "Use half the amount plus a pinch of cinnamon",
+  "note": "Less complex, but still warm and aromatic.",
+  "display": "Cumin + cinnamon"
+ },
+ {
+  "from": "Mayonnaise",
+  "to": "Yogurt",
+  "ratio": "Use thick yogurt with a pinch of salt",
+  "note": "Lighter and tangier.",
+  "notFor": [
+   "baking"
+  ]
+ },
+ {
+  "from": "Cheese",
+  "to": "Paneer",
+  "ratio": "Use the same amount",
+  "note": "Mild and does not melt; fine in salads and curries.",
+  "onlyFor": [
+   "raw",
+   "curry"
+  ]
+ },
+ {
+  "from": "Paneer",
+  "to": "Cheese",
+  "ratio": "Use firm cheese, same amount",
+  "note": "Saltier; add at the end.",
+  "onlyFor": [
+   "curry"
+  ]
+ }
+]

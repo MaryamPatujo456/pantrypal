@@ -1,0 +1,2187 @@
+[
+ {
+  "id": "chicken-karahi",
+  "name": "Chicken Karahi",
+  "description": "A classic Pakistani wok-cooked chicken curry with tomatoes, ginger and green chilies.",
+  "category": "Dinner",
+  "cuisine": "Pakistani",
+  "difficulty": "Medium",
+  "prepMinutes": 15,
+  "cookMinutes": 30,
+  "servings": 4,
+  "emoji": "🍛",
+  "tags": [
+   "curry"
+  ],
+  "ingredients": [
+   {
+    "name": "Chicken",
+    "quantity": 750,
+    "unit": "g",
+    "price": 1100
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 4,
+    "unit": "pcs",
+    "price": 120
+   },
+   {
+    "name": "Ginger",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Garlic",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Green chilies",
+    "quantity": 4,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Chili powder",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Cumin",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   },
+   {
+    "name": "Oil",
+    "quantity": 4,
+    "unit": "tbsp",
+    "price": 60
+   },
+   {
+    "name": "Coriander",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 20,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Heat oil in a karahi or wok and add the chicken. Fry on high heat until it changes colour.",
+   "Add ginger and garlic and fry for 2 minutes.",
+   "Add chopped tomatoes, salt, chili powder and cumin. Cover and cook for 10 minutes.",
+   "Uncover and cook on high heat, stirring, until the oil separates from the masala.",
+   "Add sliced green chilies, simmer 2 more minutes and garnish with fresh coriander."
+  ]
+ },
+ {
+  "id": "masoor-daal",
+  "name": "Masoor Daal",
+  "description": "Comforting red lentils tempered with garlic and cumin. Perfect with rice or roti.",
+  "category": "Lunch",
+  "cuisine": "Pakistani",
+  "difficulty": "Easy",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 4,
+  "emoji": "🥣",
+  "tags": [
+   "curry",
+   "soup"
+  ],
+  "ingredients": [
+   {
+    "name": "Lentils",
+    "quantity": 1,
+    "unit": "cup",
+    "price": 180
+   },
+   {
+    "name": "Onion",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Garlic",
+    "quantity": 4,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Turmeric",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Chili powder",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   },
+   {
+    "name": "Oil",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 45
+   },
+   {
+    "name": "Water",
+    "quantity": 3,
+    "unit": "cup",
+    "price": 0
+   },
+   {
+    "name": "Coriander",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 20,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Wash the lentils and boil them in water with turmeric, salt and chili powder for 20 minutes until soft.",
+   "Mash lightly and add chopped tomato. Simmer for 5 minutes.",
+   "For the tarka, heat oil, fry sliced onion and garlic until golden.",
+   "Pour the tarka over the daal and garnish with coriander."
+  ]
+ },
+ {
+  "id": "jeera-rice",
+  "name": "Jeera Rice",
+  "description": "Fragrant basmati rice cooked with toasted cumin seeds.",
+  "category": "Lunch",
+  "cuisine": "Pakistani",
+  "difficulty": "Easy",
+  "prepMinutes": 5,
+  "cookMinutes": 20,
+  "servings": 4,
+  "emoji": "🍚",
+  "tags": [
+   "rice_dish"
+  ],
+  "ingredients": [
+   {
+    "name": "Rice",
+    "quantity": 2,
+    "unit": "cup",
+    "price": 300
+   },
+   {
+    "name": "Cumin",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Oil",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 30
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   },
+   {
+    "name": "Water",
+    "quantity": 4,
+    "unit": "cup",
+    "price": 0
+   }
+  ],
+  "steps": [
+   "Rinse the rice and soak for 20 minutes.",
+   "Heat oil and fry the cumin until it sizzles.",
+   "Add drained rice, water and salt. Bring to a boil.",
+   "Cover and cook on low heat for 12 minutes, then rest 5 minutes and fluff with a fork."
+  ]
+ },
+ {
+  "id": "chicken-biryani",
+  "name": "Chicken Biryani",
+  "description": "Layered spiced rice and chicken: the celebration dish of Pakistan.",
+  "category": "Dinner",
+  "cuisine": "Pakistani",
+  "difficulty": "Hard",
+  "prepMinutes": 30,
+  "cookMinutes": 60,
+  "servings": 6,
+  "emoji": "🍗",
+  "tags": [
+   "rice_dish",
+   "curry"
+  ],
+  "ingredients": [
+   {
+    "name": "Chicken",
+    "quantity": 1,
+    "unit": "kg",
+    "price": 1450
+   },
+   {
+    "name": "Rice",
+    "quantity": 3,
+    "unit": "cup",
+    "price": 450
+   },
+   {
+    "name": "Onion",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 90
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 90
+   },
+   {
+    "name": "Yogurt",
+    "quantity": 1,
+    "unit": "cup",
+    "price": 120
+   },
+   {
+    "name": "Ginger",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Garlic",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Biryani masala",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 80
+   },
+   {
+    "name": "Green chilies",
+    "quantity": 4,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Mint",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 30
+   },
+   {
+    "name": "Oil",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 120
+   },
+   {
+    "name": "Salt",
+    "quantity": 2,
+    "unit": "tsp",
+    "price": 4
+   }
+  ],
+  "steps": [
+   "Soak rice for 30 minutes. Fry sliced onions in oil until golden; remove half for garnish.",
+   "Add chicken, ginger, garlic and biryani masala. Fry for 5 minutes.",
+   "Add tomatoes and yogurt and cook until the chicken is tender and the oil separates.",
+   "Boil the rice with salt until 70% cooked, then drain.",
+   "Layer rice over the chicken with mint, green chilies and fried onions.",
+   "Cover tightly and cook on very low heat (dum) for 15 minutes."
+  ]
+ },
+ {
+  "id": "aloo-paratha",
+  "name": "Aloo Paratha",
+  "description": "Flaky flatbread stuffed with spiced mashed potatoes. A beloved breakfast.",
+  "category": "Breakfast",
+  "cuisine": "Pakistani",
+  "difficulty": "Medium",
+  "prepMinutes": 20,
+  "cookMinutes": 20,
+  "servings": 4,
+  "emoji": "🫓",
+  "tags": [
+   "frying"
+  ],
+  "ingredients": [
+   {
+    "name": "Wheat flour",
+    "quantity": 2,
+    "unit": "cup",
+    "price": 120
+   },
+   {
+    "name": "Potatoes",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 90
+   },
+   {
+    "name": "Green chilies",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 10
+   },
+   {
+    "name": "Coriander",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 20
+   },
+   {
+    "name": "Chili powder",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   },
+   {
+    "name": "Water",
+    "quantity": 0.75,
+    "unit": "cup",
+    "price": 0
+   },
+   {
+    "name": "Ghee",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 120
+   }
+  ],
+  "steps": [
+   "Knead the flour with water into a soft dough and rest for 15 minutes.",
+   "Boil and mash the potatoes; mix with chopped chilies, coriander, chili powder and salt.",
+   "Fill a ball of dough with the potato mixture and roll out gently.",
+   "Cook on a hot tawa, brushing with ghee, until golden on both sides."
+  ]
+ },
+ {
+  "id": "masala-omelette",
+  "name": "Masala Omelette",
+  "description": "Fluffy eggs with onion, tomato and green chili. Ready in 10 minutes.",
+  "category": "Breakfast",
+  "cuisine": "Pakistani",
+  "difficulty": "Easy",
+  "prepMinutes": 5,
+  "cookMinutes": 5,
+  "servings": 2,
+  "emoji": "🍳",
+  "tags": [
+   "frying"
+  ],
+  "ingredients": [
+   {
+    "name": "Eggs",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 90
+   },
+   {
+    "name": "Onion",
+    "quantity": 0.5,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 0.5,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Green chilies",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 5
+   },
+   {
+    "name": "Coriander",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 5,
+    "optional": true
+   },
+   {
+    "name": "Salt",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 1
+   },
+   {
+    "name": "Oil",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 15
+   }
+  ],
+  "steps": [
+   "Finely chop the onion, tomato, chili and coriander.",
+   "Whisk the eggs with salt and the chopped vegetables.",
+   "Heat oil in a pan, pour in the eggs and cook on medium heat.",
+   "Fold when the bottom is set and serve hot with paratha or toast."
+  ]
+ },
+ {
+  "id": "french-toast",
+  "name": "French Toast",
+  "description": "Golden bread soaked in a cinnamon custard. A sweet weekend treat.",
+  "category": "Breakfast",
+  "cuisine": "International",
+  "difficulty": "Easy",
+  "prepMinutes": 5,
+  "cookMinutes": 10,
+  "servings": 2,
+  "emoji": "🍞",
+  "tags": [
+   "sweet",
+   "frying"
+  ],
+  "ingredients": [
+   {
+    "name": "Bread",
+    "quantity": 4,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Eggs",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Milk",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 40
+   },
+   {
+    "name": "Sugar",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 10
+   },
+   {
+    "name": "Cinnamon",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Butter",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 40
+   },
+   {
+    "name": "Honey",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 30,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Whisk eggs, milk, sugar and cinnamon in a shallow dish.",
+   "Dip each slice of bread in the mixture for a few seconds per side.",
+   "Melt butter in a pan and fry the bread until golden on both sides.",
+   "Serve warm, drizzled with honey."
+  ]
+ },
+ {
+  "id": "overnight-oats",
+  "name": "Overnight Oats",
+  "description": "No-cook creamy oats with banana and honey. Prepare tonight, enjoy tomorrow.",
+  "category": "Breakfast",
+  "cuisine": "International",
+  "difficulty": "Easy",
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "servings": 1,
+  "emoji": "🥣",
+  "tags": [
+   "raw",
+   "sweet"
+  ],
+  "ingredients": [
+   {
+    "name": "Oats",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 50
+   },
+   {
+    "name": "Milk",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 40
+   },
+   {
+    "name": "Yogurt",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 30
+   },
+   {
+    "name": "Honey",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 30
+   },
+   {
+    "name": "Banana",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   }
+  ],
+  "steps": [
+   "Mix oats, milk, yogurt and honey in a jar.",
+   "Cover and refrigerate overnight (at least 6 hours).",
+   "In the morning, top with sliced banana and enjoy cold."
+  ]
+ },
+ {
+  "id": "banana-smoothie",
+  "name": "Banana Smoothie",
+  "description": "A creamy, naturally sweet drink that rescues ripe bananas.",
+  "category": "Drink",
+  "cuisine": "International",
+  "difficulty": "Easy",
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "servings": 2,
+  "emoji": "🍌",
+  "tags": [
+   "drink",
+   "raw",
+   "sweet"
+  ],
+  "ingredients": [
+   {
+    "name": "Banana",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Milk",
+    "quantity": 1.5,
+    "unit": "cup",
+    "price": 120
+   },
+   {
+    "name": "Honey",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 30
+   },
+   {
+    "name": "Oats",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 15,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Peel and slice the bananas.",
+   "Blend bananas, milk, honey and oats until smooth.",
+   "Serve immediately, chilled."
+  ]
+ },
+ {
+  "id": "chana-chaat",
+  "name": "Chana Chaat",
+  "description": "Tangy chickpea salad with fresh vegetables and chaat masala.",
+  "category": "Snack",
+  "cuisine": "Pakistani",
+  "difficulty": "Easy",
+  "prepMinutes": 15,
+  "cookMinutes": 0,
+  "servings": 4,
+  "emoji": "🥗",
+  "tags": [
+   "raw"
+  ],
+  "ingredients": [
+   {
+    "name": "Chickpeas",
+    "quantity": 2,
+    "unit": "cup",
+    "price": 200
+   },
+   {
+    "name": "Onion",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Cucumber",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Chaat masala",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 15
+   },
+   {
+    "name": "Lemon juice",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Green chilies",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 5
+   },
+   {
+    "name": "Coriander",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 20
+   }
+  ],
+  "steps": [
+   "Use boiled or canned chickpeas, drained.",
+   "Finely chop the onion, tomato, cucumber, chili and coriander.",
+   "Mix everything with chaat masala and lemon juice.",
+   "Taste, adjust and serve right away."
+  ]
+ },
+ {
+  "id": "aloo-gobi",
+  "name": "Aloo Gobi",
+  "description": "Dry-style potato and cauliflower curry with warming spices.",
+  "category": "Lunch",
+  "cuisine": "Pakistani",
+  "difficulty": "Easy",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 4,
+  "emoji": "🥔",
+  "tags": [
+   "curry"
+  ],
+  "ingredients": [
+   {
+    "name": "Potatoes",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Cauliflower",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 150
+   },
+   {
+    "name": "Onion",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Garlic",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Turmeric",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Chili powder",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Cumin",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Oil",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 45
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   },
+   {
+    "name": "Coriander",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 20,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Cut potatoes and cauliflower into bite-size pieces.",
+   "Heat oil, add cumin, then onion, ginger and garlic. Fry until soft.",
+   "Add tomatoes and spices and cook until mushy.",
+   "Add the vegetables, cover and cook on low heat for 15–20 minutes, stirring gently.",
+   "Garnish with coriander."
+  ]
+ },
+ {
+  "id": "palak-paneer",
+  "name": "Palak Paneer",
+  "description": "Soft paneer cubes in a smooth, gently spiced spinach gravy.",
+  "category": "Dinner",
+  "cuisine": "Pakistani",
+  "difficulty": "Medium",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 4,
+  "emoji": "🥬",
+  "tags": [
+   "curry"
+  ],
+  "ingredients": [
+   {
+    "name": "Spinach",
+    "quantity": 500,
+    "unit": "g",
+    "price": 120
+   },
+   {
+    "name": "Paneer",
+    "quantity": 250,
+    "unit": "g",
+    "price": 350
+   },
+   {
+    "name": "Onion",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Garlic",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Cream",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 80
+   },
+   {
+    "name": "Garam masala",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Oil",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 30
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   }
+  ],
+  "steps": [
+   "Blanch the spinach for 2 minutes, cool and blend to a purée.",
+   "Fry onion, garlic and ginger in oil until golden, then add tomato.",
+   "Add the spinach purée, salt and garam masala; simmer 5 minutes.",
+   "Add paneer cubes and cream, simmer 3 minutes and serve."
+  ]
+ },
+ {
+  "id": "chicken-fried-rice",
+  "name": "Chicken Fried Rice",
+  "description": "Quick wok-fried rice with chicken, egg and vegetables. Great for leftover rice.",
+  "category": "Dinner",
+  "cuisine": "Chinese",
+  "difficulty": "Easy",
+  "prepMinutes": 15,
+  "cookMinutes": 15,
+  "servings": 3,
+  "emoji": "🥡",
+  "tags": [
+   "stir_fry",
+   "rice_dish"
+  ],
+  "ingredients": [
+   {
+    "name": "Rice",
+    "quantity": 3,
+    "unit": "cup",
+    "price": 300
+   },
+   {
+    "name": "Chicken",
+    "quantity": 250,
+    "unit": "g",
+    "price": 370
+   },
+   {
+    "name": "Eggs",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Carrot",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Peas",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 50
+   },
+   {
+    "name": "Green onion",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 20
+   },
+   {
+    "name": "Soy sauce",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 40
+   },
+   {
+    "name": "Garlic",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 10
+   },
+   {
+    "name": "Oil",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 30
+   },
+   {
+    "name": "Black pepper",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   }
+  ],
+  "steps": [
+   "Use cooked, cooled rice for the best texture.",
+   "Stir-fry small chicken pieces in oil with garlic until cooked.",
+   "Push aside, scramble the eggs, then add diced carrot and peas.",
+   "Add rice, soy sauce and pepper; toss on high heat for 3 minutes.",
+   "Finish with sliced green onion."
+  ]
+ },
+ {
+  "id": "vegetable-noodles",
+  "name": "Vegetable Noodles",
+  "description": "Street-style chow mein with crunchy vegetables and a tangy sauce.",
+  "category": "Lunch",
+  "cuisine": "Chinese",
+  "difficulty": "Easy",
+  "prepMinutes": 15,
+  "cookMinutes": 10,
+  "servings": 3,
+  "emoji": "🍜",
+  "tags": [
+   "stir_fry"
+  ],
+  "ingredients": [
+   {
+    "name": "Noodles",
+    "quantity": 200,
+    "unit": "g",
+    "price": 120
+   },
+   {
+    "name": "Cabbage",
+    "quantity": 2,
+    "unit": "cup",
+    "price": 60
+   },
+   {
+    "name": "Carrot",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Bell pepper",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Soy sauce",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 40
+   },
+   {
+    "name": "Vinegar",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 10
+   },
+   {
+    "name": "Chili sauce",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Garlic",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 10
+   },
+   {
+    "name": "Oil",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 30
+   }
+  ],
+  "steps": [
+   "Boil the noodles until just tender, drain and toss with a little oil.",
+   "Stir-fry garlic and sliced vegetables on high heat for 2–3 minutes.",
+   "Add the noodles, soy sauce, vinegar and chili sauce.",
+   "Toss well and serve hot."
+  ]
+ },
+ {
+  "id": "aglio-olio",
+  "name": "Spaghetti Aglio e Olio",
+  "description": "Simple Italian pasta with garlic, olive oil and chili flakes.",
+  "category": "Dinner",
+  "cuisine": "Italian",
+  "difficulty": "Easy",
+  "prepMinutes": 5,
+  "cookMinutes": 15,
+  "servings": 2,
+  "emoji": "🍝",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "Pasta",
+    "quantity": 200,
+    "unit": "g",
+    "price": 200
+   },
+   {
+    "name": "Garlic",
+    "quantity": 5,
+    "unit": "pcs",
+    "price": 25
+   },
+   {
+    "name": "Olive oil",
+    "quantity": 4,
+    "unit": "tbsp",
+    "price": 160
+   },
+   {
+    "name": "Chili flakes",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 15
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   },
+   {
+    "name": "Black pepper",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Cheese",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 60,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Boil the pasta in well-salted water until al dente. Save half a cup of pasta water.",
+   "Gently cook sliced garlic in olive oil until pale golden.",
+   "Add chili flakes, the drained pasta and a splash of pasta water.",
+   "Toss until glossy, season with pepper and top with cheese."
+  ]
+ },
+ {
+  "id": "creamy-chicken-pasta",
+  "name": "Creamy Chicken Pasta",
+  "description": "Rich and comforting pasta in a garlicky cream sauce.",
+  "category": "Dinner",
+  "cuisine": "Italian",
+  "difficulty": "Medium",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 3,
+  "emoji": "🍝",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "Pasta",
+    "quantity": 250,
+    "unit": "g",
+    "price": 250
+   },
+   {
+    "name": "Chicken",
+    "quantity": 300,
+    "unit": "g",
+    "price": 440
+   },
+   {
+    "name": "Cream",
+    "quantity": 1,
+    "unit": "cup",
+    "price": 320
+   },
+   {
+    "name": "Garlic",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Butter",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 80
+   },
+   {
+    "name": "Cheese",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 180
+   },
+   {
+    "name": "Oregano",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 15
+   },
+   {
+    "name": "Black pepper",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   }
+  ],
+  "steps": [
+   "Cook the pasta until al dente and drain.",
+   "Season chicken strips with salt and pepper; cook in butter until golden.",
+   "Add garlic, then cream and oregano. Simmer for 3 minutes.",
+   "Stir in cheese until melted, add the pasta and toss well."
+  ]
+ },
+ {
+  "id": "tomato-soup",
+  "name": "Tomato Soup",
+  "description": "Velvety homemade tomato soup. Great for using up soft tomatoes.",
+  "category": "Lunch",
+  "cuisine": "International",
+  "difficulty": "Easy",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 3,
+  "emoji": "🍅",
+  "tags": [
+   "soup"
+  ],
+  "ingredients": [
+   {
+    "name": "Tomatoes",
+    "quantity": 6,
+    "unit": "pcs",
+    "price": 180
+   },
+   {
+    "name": "Onion",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Garlic",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Butter",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 40
+   },
+   {
+    "name": "Sugar",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   },
+   {
+    "name": "Black pepper",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Water",
+    "quantity": 2,
+    "unit": "cup",
+    "price": 0
+   },
+   {
+    "name": "Cream",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 40,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Melt butter and soften the chopped onion and garlic.",
+   "Add chopped tomatoes, sugar, salt and water. Simmer for 20 minutes.",
+   "Blend until smooth and season with pepper.",
+   "Serve with a swirl of cream."
+  ]
+ },
+ {
+  "id": "chicken-shawarma-wrap",
+  "name": "Chicken Shawarma Wrap",
+  "description": "Garlicky yogurt-marinated chicken wrapped with fresh salad.",
+  "category": "Lunch",
+  "cuisine": "Middle Eastern",
+  "difficulty": "Medium",
+  "prepMinutes": 20,
+  "cookMinutes": 15,
+  "servings": 4,
+  "emoji": "🌯",
+  "tags": [
+   "frying"
+  ],
+  "ingredients": [
+   {
+    "name": "Chicken",
+    "quantity": 500,
+    "unit": "g",
+    "price": 730
+   },
+   {
+    "name": "Yogurt",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 60
+   },
+   {
+    "name": "Garlic",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Lemon juice",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Paprika",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 15
+   },
+   {
+    "name": "Cumin",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Bread",
+    "quantity": 4,
+    "unit": "pcs",
+    "price": 160
+   },
+   {
+    "name": "Lettuce",
+    "quantity": 1,
+    "unit": "cup",
+    "price": 60
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Cucumber",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Mayonnaise",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 60
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   }
+  ],
+  "steps": [
+   "Marinate chicken strips in yogurt, garlic, lemon juice, paprika, cumin and salt for 15 minutes.",
+   "Cook the chicken in a hot pan until charred and cooked through.",
+   "Warm the pita or wraps and spread with garlic mayonnaise.",
+   "Fill with chicken, lettuce, tomato and cucumber, then roll up."
+  ]
+ },
+ {
+  "id": "shami-kabab",
+  "name": "Shami Kabab",
+  "description": "Melt-in-the-mouth kababs of minced meat and lentils. Freezer-friendly.",
+  "category": "Snack",
+  "cuisine": "Pakistani",
+  "difficulty": "Hard",
+  "prepMinutes": 30,
+  "cookMinutes": 45,
+  "servings": 6,
+  "emoji": "🥙",
+  "tags": [
+   "frying"
+  ],
+  "ingredients": [
+   {
+    "name": "Minced meat",
+    "quantity": 500,
+    "unit": "g",
+    "price": 800
+   },
+   {
+    "name": "Lentils",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 90
+   },
+   {
+    "name": "Onion",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Ginger",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Garlic",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Garam masala",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 15
+   },
+   {
+    "name": "Eggs",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Mint",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 15
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   },
+   {
+    "name": "Oil",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 120
+   }
+  ],
+  "steps": [
+   "Boil the mince and lentils with ginger, garlic, salt and garam masala until dry and tender.",
+   "Grind the mixture into a smooth paste.",
+   "Mix in chopped onion, mint and the egg.",
+   "Shape into round patties and shallow-fry until golden on both sides."
+  ]
+ },
+ {
+  "id": "keema-matar",
+  "name": "Keema Matar",
+  "description": "Spiced minced meat cooked with sweet green peas.",
+  "category": "Dinner",
+  "cuisine": "Pakistani",
+  "difficulty": "Medium",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "emoji": "🫛",
+  "tags": [
+   "curry"
+  ],
+  "ingredients": [
+   {
+    "name": "Minced meat",
+    "quantity": 500,
+    "unit": "g",
+    "price": 800
+   },
+   {
+    "name": "Peas",
+    "quantity": 1,
+    "unit": "cup",
+    "price": 100
+   },
+   {
+    "name": "Onion",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Ginger",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Garlic",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Turmeric",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Chili powder",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Garam masala",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 15
+   },
+   {
+    "name": "Yogurt",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 30
+   },
+   {
+    "name": "Oil",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 45
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   }
+  ],
+  "steps": [
+   "Fry onions in oil until golden, then add ginger and garlic.",
+   "Add mince and cook until it browns.",
+   "Add tomatoes, yogurt and spices; cook until the oil separates.",
+   "Add peas with a splash of water and simmer 10 minutes. Finish with garam masala."
+  ]
+ },
+ {
+  "id": "beef-nihari",
+  "name": "Beef Nihari",
+  "description": "Slow-cooked, deeply spiced beef stew, traditionally enjoyed for breakfast.",
+  "category": "Dinner",
+  "cuisine": "Pakistani",
+  "difficulty": "Hard",
+  "prepMinutes": 20,
+  "cookMinutes": 180,
+  "servings": 6,
+  "emoji": "🍲",
+  "tags": [
+   "curry"
+  ],
+  "ingredients": [
+   {
+    "name": "Beef",
+    "quantity": 1,
+    "unit": "kg",
+    "price": 1300
+   },
+   {
+    "name": "Wheat flour",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 15
+   },
+   {
+    "name": "Onion",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Ginger",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 40
+   },
+   {
+    "name": "Garlic",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Garam masala",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 60
+   },
+   {
+    "name": "Chili powder",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 30
+   },
+   {
+    "name": "Ghee",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 400
+   },
+   {
+    "name": "Salt",
+    "quantity": 2,
+    "unit": "tsp",
+    "price": 4
+   },
+   {
+    "name": "Water",
+    "quantity": 8,
+    "unit": "cup",
+    "price": 0
+   },
+   {
+    "name": "Lemon",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 20,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Brown sliced onion in ghee, then add beef, garlic and half the ginger.",
+   "Add spices and salt; fry for 5 minutes.",
+   "Add water and simmer covered on low heat for about 3 hours until very tender.",
+   "Mix the flour with water and stir in to thicken; cook 15 minutes more.",
+   "Serve garnished with ginger slivers and a squeeze of lemon."
+  ]
+ },
+ {
+  "id": "fish-fry",
+  "name": "Crispy Fish Fry",
+  "description": "Lahori-style spiced fish, crisp outside and juicy inside.",
+  "category": "Dinner",
+  "cuisine": "Pakistani",
+  "difficulty": "Medium",
+  "prepMinutes": 20,
+  "cookMinutes": 15,
+  "servings": 4,
+  "emoji": "🐟",
+  "tags": [
+   "frying"
+  ],
+  "ingredients": [
+   {
+    "name": "Fish",
+    "quantity": 500,
+    "unit": "g",
+    "price": 900
+   },
+   {
+    "name": "Chili powder",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Turmeric",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Garlic",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Lemon juice",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Cornflour",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 30
+   },
+   {
+    "name": "Oil",
+    "quantity": 1,
+    "unit": "cup",
+    "price": 240
+   },
+   {
+    "name": "Salt",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 2
+   }
+  ],
+  "steps": [
+   "Pat the fish pieces dry.",
+   "Mix spices, ginger, garlic, lemon juice, salt and cornflour into a thick paste.",
+   "Coat the fish and rest for 15 minutes.",
+   "Deep-fry in hot oil until golden and crisp. Drain on paper towels."
+  ]
+ },
+ {
+  "id": "kheer",
+  "name": "Rice Kheer",
+  "description": "Creamy, cardamom-scented rice pudding.",
+  "category": "Dessert",
+  "cuisine": "Pakistani",
+  "difficulty": "Medium",
+  "prepMinutes": 5,
+  "cookMinutes": 45,
+  "servings": 5,
+  "emoji": "🍮",
+  "tags": [
+   "dessert",
+   "sweet"
+  ],
+  "ingredients": [
+   {
+    "name": "Milk",
+    "quantity": 1,
+    "unit": "L",
+    "price": 280
+   },
+   {
+    "name": "Rice",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 40
+   },
+   {
+    "name": "Sugar",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 60
+   },
+   {
+    "name": "Cardamom",
+    "quantity": 4,
+    "unit": "pcs",
+    "price": 30
+   }
+  ],
+  "steps": [
+   "Rinse and soak the rice for 20 minutes.",
+   "Bring the milk to a boil, add rice and crushed cardamom.",
+   "Simmer on low heat, stirring often, for 35–40 minutes until thick.",
+   "Stir in sugar, cook 5 minutes more and serve warm or chilled."
+  ]
+ },
+ {
+  "id": "pancakes",
+  "name": "Fluffy Pancakes",
+  "description": "Soft, fluffy pancakes made from pantry basics.",
+  "category": "Breakfast",
+  "cuisine": "International",
+  "difficulty": "Easy",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 3,
+  "emoji": "🥞",
+  "tags": [
+   "baking",
+   "sweet"
+  ],
+  "ingredients": [
+   {
+    "name": "Flour",
+    "quantity": 1,
+    "unit": "cup",
+    "price": 50
+   },
+   {
+    "name": "Milk",
+    "quantity": 1,
+    "unit": "cup",
+    "price": 80
+   },
+   {
+    "name": "Eggs",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Sugar",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Baking powder",
+    "quantity": 2,
+    "unit": "tsp",
+    "price": 15
+   },
+   {
+    "name": "Butter",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 80
+   },
+   {
+    "name": "Salt",
+    "quantity": 0.25,
+    "unit": "tsp",
+    "price": 1
+   },
+   {
+    "name": "Honey",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 60,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Whisk flour, sugar, baking powder and salt.",
+   "Add milk, egg and melted butter; mix until just combined.",
+   "Pour small ladles onto a hot greased pan.",
+   "Flip when bubbles appear and cook until golden. Serve with honey."
+  ]
+ },
+ {
+  "id": "mug-cake",
+  "name": "Chocolate Mug Cake",
+  "description": "A rich chocolate cake made in the microwave in just 2 minutes.",
+  "category": "Dessert",
+  "cuisine": "International",
+  "difficulty": "Easy",
+  "prepMinutes": 5,
+  "cookMinutes": 2,
+  "servings": 1,
+  "emoji": "🧁",
+  "tags": [
+   "baking",
+   "dessert",
+   "sweet"
+  ],
+  "ingredients": [
+   {
+    "name": "Flour",
+    "quantity": 4,
+    "unit": "tbsp",
+    "price": 15
+   },
+   {
+    "name": "Cocoa powder",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 40
+   },
+   {
+    "name": "Sugar",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 20
+   },
+   {
+    "name": "Milk",
+    "quantity": 3,
+    "unit": "tbsp",
+    "price": 15
+   },
+   {
+    "name": "Oil",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 30
+   },
+   {
+    "name": "Baking powder",
+    "quantity": 0.25,
+    "unit": "tsp",
+    "price": 3
+   },
+   {
+    "name": "Vanilla essence",
+    "quantity": 0.25,
+    "unit": "tsp",
+    "price": 10
+   }
+  ],
+  "steps": [
+   "Mix flour, cocoa, sugar and baking powder in a large mug.",
+   "Stir in milk, oil and vanilla until smooth.",
+   "Microwave on high for 70–90 seconds.",
+   "Let it cool for a minute before eating."
+  ]
+ },
+ {
+  "id": "banana-bread",
+  "name": "Banana Bread",
+  "description": "Moist banana loaf: the best way to use overripe bananas.",
+  "category": "Dessert",
+  "cuisine": "International",
+  "difficulty": "Medium",
+  "prepMinutes": 15,
+  "cookMinutes": 50,
+  "servings": 8,
+  "emoji": "🍌",
+  "tags": [
+   "baking",
+   "dessert",
+   "sweet"
+  ],
+  "ingredients": [
+   {
+    "name": "Flour",
+    "quantity": 1.5,
+    "unit": "cup",
+    "price": 75
+   },
+   {
+    "name": "Banana",
+    "quantity": 3,
+    "unit": "pcs",
+    "price": 90
+   },
+   {
+    "name": "Sugar",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 60
+   },
+   {
+    "name": "Eggs",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Butter",
+    "quantity": 0.25,
+    "unit": "cup",
+    "price": 240
+   },
+   {
+    "name": "Baking soda",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Vanilla essence",
+    "quantity": 1,
+    "unit": "tsp",
+    "price": 20
+   },
+   {
+    "name": "Salt",
+    "quantity": 0.25,
+    "unit": "tsp",
+    "price": 1
+   }
+  ],
+  "steps": [
+   "Preheat the oven to 175°C and grease a loaf tin.",
+   "Mash the bananas and mix with melted butter, sugar, egg and vanilla.",
+   "Fold in flour, baking soda and salt until just combined.",
+   "Bake for 50 minutes until a skewer comes out clean. Cool before slicing."
+  ]
+ },
+ {
+  "id": "greek-salad",
+  "name": "Fresh Garden Salad",
+  "description": "Crisp vegetables with cheese and a lemony olive-oil dressing.",
+  "category": "Lunch",
+  "cuisine": "Mediterranean",
+  "difficulty": "Easy",
+  "prepMinutes": 15,
+  "cookMinutes": 0,
+  "servings": 2,
+  "emoji": "🥗",
+  "tags": [
+   "raw"
+  ],
+  "ingredients": [
+   {
+    "name": "Cucumber",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Tomatoes",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 60
+   },
+   {
+    "name": "Onion",
+    "quantity": 0.5,
+    "unit": "pcs",
+    "price": 15
+   },
+   {
+    "name": "Lettuce",
+    "quantity": 2,
+    "unit": "cup",
+    "price": 120
+   },
+   {
+    "name": "Cheese",
+    "quantity": 100,
+    "unit": "g",
+    "price": 350
+   },
+   {
+    "name": "Olive oil",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 80
+   },
+   {
+    "name": "Lemon juice",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 10
+   },
+   {
+    "name": "Oregano",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Salt",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 1
+   }
+  ],
+  "steps": [
+   "Chop the cucumber, tomatoes, onion and lettuce.",
+   "Whisk olive oil, lemon juice, oregano and salt.",
+   "Toss the vegetables with the dressing.",
+   "Top with crumbled or cubed cheese and serve."
+  ]
+ },
+ {
+  "id": "raita",
+  "name": "Mint Raita",
+  "description": "Cooling yogurt dip with cucumber and mint. Perfect with biryani.",
+  "category": "Snack",
+  "cuisine": "Pakistani",
+  "difficulty": "Easy",
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "servings": 4,
+  "emoji": "🥒",
+  "tags": [
+   "raw"
+  ],
+  "ingredients": [
+   {
+    "name": "Yogurt",
+    "quantity": 2,
+    "unit": "cup",
+    "price": 240
+   },
+   {
+    "name": "Cucumber",
+    "quantity": 1,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Mint",
+    "quantity": 2,
+    "unit": "tbsp",
+    "price": 10
+   },
+   {
+    "name": "Cumin",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 5
+   },
+   {
+    "name": "Salt",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "price": 1
+   }
+  ],
+  "steps": [
+   "Whisk the yogurt until smooth.",
+   "Grate the cucumber and squeeze out excess water.",
+   "Mix in cucumber, chopped mint, roasted cumin and salt.",
+   "Chill until serving."
+  ]
+ },
+ {
+  "id": "doodh-patti",
+  "name": "Doodh Patti Chai",
+  "description": "Strong, milky Pakistani tea brewed with cardamom.",
+  "category": "Drink",
+  "cuisine": "Pakistani",
+  "difficulty": "Easy",
+  "prepMinutes": 2,
+  "cookMinutes": 8,
+  "servings": 2,
+  "emoji": "☕",
+  "tags": [
+   "drink",
+   "sweet"
+  ],
+  "ingredients": [
+   {
+    "name": "Milk",
+    "quantity": 1.5,
+    "unit": "cup",
+    "price": 120
+   },
+   {
+    "name": "Water",
+    "quantity": 0.5,
+    "unit": "cup",
+    "price": 0
+   },
+   {
+    "name": "Tea",
+    "quantity": 2,
+    "unit": "tsp",
+    "price": 20
+   },
+   {
+    "name": "Sugar",
+    "quantity": 2,
+    "unit": "tsp",
+    "price": 10
+   },
+   {
+    "name": "Cardamom",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 15,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Bring milk, water and crushed cardamom to a boil.",
+   "Add the tea leaves and sugar.",
+   "Simmer for 3–4 minutes until rich and golden-brown.",
+   "Strain into cups and serve hot."
+  ]
+ },
+ {
+  "id": "grilled-cheese",
+  "name": "Grilled Cheese Sandwich",
+  "description": "Crispy, buttery toast with gooey melted cheese.",
+  "category": "Snack",
+  "cuisine": "International",
+  "difficulty": "Easy",
+  "prepMinutes": 3,
+  "cookMinutes": 7,
+  "servings": 1,
+  "emoji": "🥪",
+  "tags": [
+   "frying"
+  ],
+  "ingredients": [
+   {
+    "name": "Bread",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 30
+   },
+   {
+    "name": "Cheese",
+    "quantity": 2,
+    "unit": "pcs",
+    "price": 80
+   },
+   {
+    "name": "Butter",
+    "quantity": 1,
+    "unit": "tbsp",
+    "price": 40
+   }
+  ],
+  "steps": [
+   "Butter one side of each bread slice.",
+   "Place cheese between the slices, buttered sides out.",
+   "Cook in a pan on medium-low heat until golden, about 3 minutes per side.",
+   "Slice and serve hot."
+  ]
+ }
+]
